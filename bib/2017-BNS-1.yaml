@@ -1,0 +1,12 @@
+dblp_key: conf/sigmetrics/BondorfNS17
+dblp_label: '[c11]'
+dblp_type: inproceedings
+acceptance_rate: 13.3%
+core_rank: A*
+core_edition: SIGMETRICS, CORE2017
+core_source: Steffen, 9 Dec 2026 (SIGMETRICS 2017 conference rank CORE2017 = A*)
+category: conference
+entry_note: (extended abstract)
+version_notes:
+- 'Full paper: Proceedings of the ACM on Measurement and Analysis of Computing Systems (POMACS) 1(1), 2017 [2017-BNS-2]'
+- 'Preprint: arXiv:1603.02094 [2016-BNS-1]'
